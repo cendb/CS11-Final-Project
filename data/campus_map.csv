@@ -1,0 +1,13 @@
+Location A,Location B,Distance (m)
+Main Gate,Administration,150
+Main Gate,Canteen,200
+Administration,Library,120
+Administration,CST Building,250
+Library,CST Building,100
+Library,Computer Lab,180
+CST Building,Computer Lab,90
+CST Building,Gymnasium,300
+Canteen,Gymnasium,160
+Canteen,Dormitory,220
+Gymnasium,Dormitory,140
+Computer Lab,Dormitory,350

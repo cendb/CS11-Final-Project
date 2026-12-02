@@ -1,0 +1,5 @@
+Course Code,Course Title,Prerequisites
+CS201,Advanced Topics A,CS203
+CS202,Advanced Topics B,CS201
+CS203,Advanced Topics C,CS202
+CS204,Seminar,CS101

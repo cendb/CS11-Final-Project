@@ -1,0 +1,13 @@
+Course Code,Course Title,Prerequisites
+CS101,Introduction to Computing,None
+CS102,Computer Programming 1,CS101
+CS103,Discrete Structures 1,None
+CS104,Computer Programming 2,CS102
+CS105,Data Structures,"CS104, CS103"
+CS106,Discrete Structures 2,CS103
+CS107,Algorithms,"CS105, CS106"
+CS108,Database Systems,CS104
+CS109,Computer Organization,CS101
+CS110,Operating Systems,"CS105, CS109"
+CS111,Software Engineering,"CS108, CS105"
+CS112,Capstone Project,"CS107, CS110, CS111"

@@ -1,0 +1,13 @@
+ID,Topic,Problem,Input1,Input2,Input3,Input4,Input5,Input6,Input7,Input8
+C1,Timetable,Choose and arrange 5 of 8 subjects in 5 time slots.,8,5,,,,,,
+C2,Committee,Choose a committee of 4 from 12 students.,12,4,,,,,,
+C3,Committee with condition,"From 7 BSCS and 5 BSIT students, choose a committee of 4 with at least 2 BSCS students.",7,5,4,2,,,,
+C4,Seating (row),Seat 6 students in a row of 6 chairs.,6,,,,,,,
+C5,Seating (circle),Seat 6 students around a circular table (rotations count as the same).,6,,,,,,,
+C6,Seating with condition,Seat 6 students in a row if two particular students must sit next to each other.,6,,,,,,,
+C7,"Room codes, repeats allowed","Codes of 3 letters (A–Z) followed by 2 digits (0–9), repeats allowed.",3,2,,,,,,
+C8,"Room codes, no repeats","Same codes as C7, but no letter and no digit may repeat.",3,2,,,,,,
+C9,Arranging letters,Distinct arrangements of the letters in the word SCHEDULE.,SCHEDULE,,,,,,,
+C10,Inclusion-exclusion,"60 students: 35 in Programming Club (A), 28 in Math Club (B), 20 in Robotics Club (C); A∩B = 12, A∩C = 9, B∩C = 7, A∩B∩C = 4. How many belong to at least one club? How many to none?",60,35,28,20,12,9,7,4
+C11,Binomial theorem,Find the coefficient of x³y⁴ in (x + y)⁷.,7,3,,,,,,
+C12,Pascal’s triangle,"Generate row 10 of Pascal’s triangle (the row that begins 1, 10...).",10,,,,,,,

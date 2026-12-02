@@ -1,0 +1,9 @@
+Rule,Statement,Meaning
+R1,(P ∧ R) → E,Enrollment is allowed when the prerequisite is passed and fees are paid.
+R2,P → (Q ∨ ¬Q),Passing the prerequisite implies the student is either in the lab section or not.
+R3,(P ∧ ¬R) ∧ R,"Passed the prerequisite, has not paid fees, and has paid fees."
+R4,(P → Q) ↔ (¬Q → ¬P),Contrapositive of the statement P → Q.
+R5,(P ∨ Q) → R,Passing the prerequisite or joining the lab implies that fees are paid.
+R6,¬(P ∧ Q) ↔ (¬P ∨ ¬Q),De Morgan’s law applied to the two conditions.
+R7,(P → Q) ∧ (Q → R) ∧ ¬(P → R),Chain of requirements where the first does not lead to the last.
+R8,(P ↔ Q) ∨ (R ∧ E),The student has either matching status for P and Q or has paid and enrolled.
